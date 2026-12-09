@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `corral` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # corral
 
 **Archive extraction that can't escape its target directory — "Zip Slip" proven blocked both ways in CI.**
